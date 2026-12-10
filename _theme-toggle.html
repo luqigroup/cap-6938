@@ -1,0 +1,16 @@
+<script>
+  // Light/dark toggle, as on alisiahkoohi.github.io: above the contents column on wide screens,
+  // in the top-right corner on narrow ones. Quarto remembers the choice across visits.
+  (function () {
+    function button(cls) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "theme-toggle " + cls; b.innerHTML = "&#9680;";
+      b.title = b.ariaLabel = "Toggle dark mode";
+      b.addEventListener("click", function () { window.quartoToggleColorScheme(); });
+      return b;
+    }
+    var t = document.getElementById("toc-title");
+    if (t) { t.innerHTML = ""; t.appendChild(button("theme-toggle-wide")); }
+    document.body.appendChild(button("theme-toggle-narrow"));
+  })();
+</script>

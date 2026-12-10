@@ -22,6 +22,7 @@ website:
 format:
   html:
     css: styles.css
+    include-after-body: _theme-toggle.html
     theme:
       light: [simplex, custom.scss]
       dark: [cyborg, custom_dark.scss]
