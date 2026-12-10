@@ -36,7 +36,7 @@ main ul > li { position: relative; }
 main ul > li::before { content: "\25B8"; position: absolute; left: -1.1em; }
 main ul ul > li::before { content: "\25B9"; }
 
-/* Contents column, as the menu there: larger text, an orange 2px marker on the current section. */
-.sidebar nav[role=doc-toc] > ul { font-size: 1.05rem; }
+/* Contents column, as the menu there: .875rem text, an orange 2px marker on the current section. */
+.sidebar nav[role=doc-toc] > ul { font-size: .875rem; }
 .sidebar nav[role=doc-toc] > ul li a { line-height: 1.5; padding-top: .15rem; padding-bottom: .15rem; }
 .sidebar nav[role=doc-toc] > ul > li > a.active { border-left-width: 2px; padding-left: calc(.6rem - 1px); }
