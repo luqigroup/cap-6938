@@ -40,3 +40,16 @@ main ul ul > li::before { content: "\25B9"; }
 .sidebar nav[role=doc-toc] > ul { font-size: .875rem; }
 .sidebar nav[role=doc-toc] > ul li a { line-height: 1.5; padding-top: .15rem; padding-bottom: .15rem; }
 .sidebar nav[role=doc-toc] > ul > li > a.active { border-left-width: 2px; padding-left: calc(.6rem - 1px); }
+
+/* Light/dark toggle (_theme-toggle.html), as on alisiahkoohi.github.io: a small framed half-circle. */
+.theme-toggle {
+  padding: .1rem .4rem; border: 1px solid #434343; border-radius: .3rem;
+  background: none; color: #FF9500; font: inherit; font-size: 1rem; font-weight: 700; line-height: 1.5; cursor: pointer;
+}
+.quarto-dark .theme-toggle { border-color: #727475; color: #f7ac43; }
+.theme-toggle:hover { background: #fca; }
+.quarto-dark .theme-toggle:hover { background: #3a3a3a; }
+#toc-title { margin: 2.35rem 0 1.5rem; padding: 0; border: 0; }   /* the toggle sits above the contents rule */
+.theme-toggle-narrow { position: absolute; top: 1rem; right: 1rem; z-index: 10; }
+@media (min-width: 768px) { .theme-toggle-narrow { display: none; } }   /* the contents column shows from 768px */
+a.quarto-color-scheme-toggle { display: none; }   /* Quarto's own small switch in the corner */
